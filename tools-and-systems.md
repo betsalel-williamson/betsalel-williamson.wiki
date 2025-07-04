@@ -1,0 +1,25 @@
+# Tools and Systems
+
+This is a list of tools and systems in use.
+
+- [Autodesk Eagle](./tools-and-systems/autodesk-eagle.md)
+  - [Export manufacturing image](./tools-and-systems/autodesk-eagle/export-manufacturing-image.md)
+  - [Import SVG to Eagle](./tools-and-systems/autodesk-eagle/import-svg-to-eagle.md)
+  - [Updating the rounding corners](./tools-and-systems/autodesk-eagle/updating-the-rounding-corners.md)
+  - [Inconsistent Footprints in Schematic and Board](./tools-and-systems/autodesk-eagle/inconsistent-footprints-in-schematic-and-board.md)
+- [GitHub](./tools-and-systems/github.md)
+- [Jira](./tools-and-systems/jira.md)
+- [Trello](./tools-and-systems/trello.md)
+- [Confluence](./tools-and-systems/confluence.md)
+- [G-Suite](./tools-and-systems/g-suite.md)
+  - [Google Domains](./tools-and-systems/g-suite/google-domains.md)
+  - [Sheets](./tools-and-systems/g-suite/sheets.md)
+  - [GAM](./tools-and-systems/g-suite/gam.md)
+- [Crunchbase](./tools-and-systems/crunchbase.md)
+- [Terraform](./tools-and-systems/terraform.md)
+- [Melio](./tools-and-systems/melio.md)
+- [Tailscale VPN](./tools-and-systems/tailscale-vpn.md)
+- [Inkscape](./tools-and-systems/inkscape.md)
+  - [Generate QR Code in Inkscape](./tools-and-systems/inkscape/generate-qr-code-in-inkscape.md)
+- [Vcard](./tools-and-systems/vcard.md)
+- [Excalidraw](./tools-and-systems/excalidraw.md)

@@ -1,0 +1,27 @@
+{
+  "name": "betsalel-williamson.wiki",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint": "markdownlint-cli2 '**/*.md'",
+    "prepare": "husky"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/betsalel-williamson/betsalel-williamson.wiki.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/betsalel-williamson/betsalel-williamson.wiki/issues"
+  },
+  "homepage": "https://github.com/betsalel-williamson/betsalel-williamson.wiki#readme",
+  "devDependencies": {
+    "husky": "^9.1.7",
+    "markdownlint-cli2": "^0.18.1"
+  }
+}
