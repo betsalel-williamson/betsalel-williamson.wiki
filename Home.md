@@ -1,6 +1,6 @@
 # Personal wiki
 
---The information here is structured to run on a (Gollum)[https://github.com/gollum/gollum] wiki and is stored here for convenience--
+--The information here is structured to run on a [Gollum](https://github.com/gollum/gollum) wiki and is stored here for convenience--
 
 Welcome to my personal wiki! This centralized knowledge base covers project documentation, research and development, and tools and systems. It also provides internal guidelines for GenAI software development, including core engineering principles and language-specific best practices.
 
